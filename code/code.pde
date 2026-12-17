@@ -98,7 +98,7 @@ void draw() {
 
   //FONDO
   noStroke();
-  fill(0, 10);
+  fill(0, 50);
   rect(0, 0, width, height);
 
 
